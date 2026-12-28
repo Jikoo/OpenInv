@@ -7,7 +7,7 @@ import org.jspecify.annotations.NullMarked;
 import java.util.logging.Logger;
 
 @NullMarked
-public class AnySilentContainer extends com.lishid.openinv.internal.paper26_3.container.AnySilentContainer {
+public class AnySilentContainer extends com.lishid.openinv.internal.paper26_4.container.AnySilentContainer {
 
   public AnySilentContainer(Logger logger, LanguageManager lang) {
     super(logger, lang);

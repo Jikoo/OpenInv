@@ -33,4 +33,7 @@ dependencies {
   compileOnly(project(":openinvadapterspigot26_3")) {
     exclude(group = "org.spigotmc", module = "spigot")
   }
+  compileOnly(project(":openinvadapterspigot26_4")) {
+    exclude(group = "org.spigotmc", module = "spigot")
+  }
 }

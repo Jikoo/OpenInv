@@ -1,12 +1,12 @@
 package com.lishid.openinv.internal.paper26_2.container.slot;
 
 import com.github.jikoo.openinv.internal.container.slot.Content;
-import com.lishid.openinv.internal.paper26_3.container.slot.ContentCrafting;
-import com.lishid.openinv.internal.paper26_3.container.slot.ContentCursor;
-import com.lishid.openinv.internal.paper26_3.container.slot.ContentDrop;
-import com.lishid.openinv.internal.paper26_3.container.slot.ContentViewOnly;
-import com.lishid.openinv.internal.paper26_3.container.slot.SlotViewOnly;
-import com.lishid.openinv.internal.paper26_3.container.slot.placeholder.Placeholders;
+import com.lishid.openinv.internal.paper26_4.container.slot.ContentCrafting;
+import com.lishid.openinv.internal.paper26_4.container.slot.ContentCursor;
+import com.lishid.openinv.internal.paper26_4.container.slot.ContentDrop;
+import com.lishid.openinv.internal.paper26_4.container.slot.ContentViewOnly;
+import com.lishid.openinv.internal.paper26_4.container.slot.SlotViewOnly;
+import com.lishid.openinv.internal.paper26_4.container.slot.placeholder.Placeholders;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.Container;
 import net.minecraft.world.inventory.Slot;
@@ -15,7 +15,7 @@ import org.bukkit.craftbukkit.inventory.CraftItemStack;
 import org.jspecify.annotations.NullMarked;
 
 @NullMarked
-public class OpenInventoryFactory extends com.lishid.openinv.internal.paper26_3.container.slot.OpenInventoryFactory {
+public class OpenInventoryFactory extends com.lishid.openinv.internal.paper26_4.container.slot.OpenInventoryFactory {
 
   @Override
   public Content<ServerPlayer, ItemStack, Container, Slot> newCrafting(

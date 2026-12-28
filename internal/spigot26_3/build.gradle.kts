@@ -20,10 +20,8 @@ tasks.withType<JavaCompile>().configureEach {
 apply<SpigotSetup>()
 
 dependencies {
-  val spigotVersion = "26.3-R0.1-SNAPSHOT"
-  extensions.getByType(SpigotDependencyExtension::class.java).version = spigotVersion
-  val spigotApi = libs.spigotapi.get()
-  compileOnly("${spigotApi.group}:${spigotApi.name}:$spigotVersion")
+  compileOnly(libs.spigotapi)
+  extensions.getByType(SpigotDependencyExtension::class.java).version = "26.3-R0.1-SNAPSHOT"
   compileOnly("com.mojang:logging:1.7.12")
   compileOnly("com.mojang:brigadier:1.3.11")
   compileOnly("com.mojang:datafixerupper:10.0.21")
@@ -31,4 +29,8 @@ dependencies {
 
   compileOnly(project(":openinvapi"))
   compileOnly(project(":openinvcommon"))
+
+  compileOnly(project(":openinvadapterspigot26_4")) {
+    exclude(group = "org.spigotmc", module = "spigot")
+  }
 }

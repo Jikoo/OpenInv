@@ -1,8 +1,8 @@
 package com.lishid.openinv.internal.paper1_21_11.container.menu;
 
 import com.github.jikoo.openinv.internal.container.slot.InventoryFactory;
-import com.lishid.openinv.internal.paper26_3.container.OpenEnderChest;
-import com.lishid.openinv.internal.paper26_3.container.menu.OpenSyncMenu;
+import com.lishid.openinv.internal.paper26_4.container.OpenEnderChest;
+import com.lishid.openinv.internal.paper26_4.container.menu.OpenSyncMenu;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.Container;
 import net.minecraft.world.entity.EquipmentSlot;
