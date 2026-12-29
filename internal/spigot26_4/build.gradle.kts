@@ -13,17 +13,6 @@ java {
   toolchain.languageVersion = JavaLanguageVersion.of(25)
 }
 
-tasks.withType<JavaCompile>().configureEach {
-  options.release = 21
-}
-
-// The code is shared with adapters for older versions, so we target Java 21, but Mojang's libraries require Java 25.
-configurations.matching { it.isCanBeResolved && it.name.endsWith("Classpath") }.all {
-  attributes {
-    attribute(TargetJvmVersion.TARGET_JVM_VERSION_ATTRIBUTE, 25)
-  }
-}
-
 apply<SpigotSetup>()
 
 dependencies {

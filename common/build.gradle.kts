@@ -7,11 +7,7 @@ dependencies {
 }
 
 java {
-  toolchain.languageVersion = JavaLanguageVersion.of(21)
-}
-
-tasks.withType<JavaCompile>().configureEach {
-  options.release = 21
+  toolchain.languageVersion = JavaLanguageVersion.of(25)
 }
 
 dependencies {

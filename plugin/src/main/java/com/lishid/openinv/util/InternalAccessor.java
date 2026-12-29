@@ -67,7 +67,7 @@ public class InternalAccessor {
   private @Nullable Accessor getAccessor(Logger logger, LanguageManager lang) {
     // Ensure version is in supported range.
     if (BukkitVersions.MINECRAFT.greaterThan(Version.of(26, 4, 1))
-        || BukkitVersions.MINECRAFT.lessThan(Version.of(1, 21, 11))) {
+        || BukkitVersions.MINECRAFT.lessThan(Version.of(26, 1))) {
       return null;
     }
 
@@ -82,11 +82,8 @@ public class InternalAccessor {
       if (BukkitVersions.MINECRAFT.greaterThanOrEqual(Version.of(26, 2))) { // 26.2
         return new com.github.jikoo.openinv.internal.spigot26_2.InternalAccessor(logger, lang);
       }
-      if (BukkitVersions.MINECRAFT.greaterThanOrEqual(Version.of(26, 1))) { // 26.1.1, 26.1.2
-        return new com.github.jikoo.openinv.internal.spigot26_1.InternalAccessor(logger, lang);
-      }
-      // Spigot min version is 26.1.1, differing from Paper for one more release.
-      return null;
+      // 26.1.1, 26.1.2
+      return new com.github.jikoo.openinv.internal.spigot26_1.InternalAccessor(logger, lang);
     }
 
     // Paper or a Paper fork, can use Mojang-mapped internals.
@@ -99,11 +96,8 @@ public class InternalAccessor {
     if (BukkitVersions.MINECRAFT.greaterThanOrEqual(Version.of(26, 2))) { // 26.2
       return new com.lishid.openinv.internal.paper26_2.InternalAccessor(logger, lang);
     }
-    if (BukkitVersions.MINECRAFT.greaterThanOrEqual(Version.of(26, 1))) { // 26.1.1, 26.1.2
-      return new com.lishid.openinv.internal.paper26_1.InternalAccessor(logger, lang);
-    }
-    // 1.21.11
-    return new com.lishid.openinv.internal.paper1_21_11.InternalAccessor(logger, lang);
+    // 26.1.1, 26.1.2
+    return new com.lishid.openinv.internal.paper26_1.InternalAccessor(logger, lang);
   }
 
   /**

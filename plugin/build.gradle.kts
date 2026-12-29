@@ -28,9 +28,6 @@ dependencies {
   implementation(project(":openinvadapterpaper26_1")) {
     exclude(group = "io.papermc.paper", module = "dev-bundle")
   }
-  implementation(project(":openinvadapterpaper1_21_11")) {
-    exclude(group = "io.papermc.paper", module = "dev-bundle")
-  }
   implementation(project(":openinvadapterspigot26_4")) {
     exclude(group = "org.spigotmc", module = "spigot")
   }
@@ -53,11 +50,7 @@ dependencies {
 }
 
 java {
-  toolchain.languageVersion = JavaLanguageVersion.of(21)
-}
-
-tasks.withType<JavaCompile>().configureEach {
-  options.release = 21
+  toolchain.languageVersion = JavaLanguageVersion.of(25)
 }
 
 tasks.withType<Test>().configureEach {
