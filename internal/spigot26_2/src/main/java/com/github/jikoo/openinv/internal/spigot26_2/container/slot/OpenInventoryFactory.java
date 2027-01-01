@@ -1,12 +1,12 @@
 package com.github.jikoo.openinv.internal.spigot26_2.container.slot;
 
 import com.github.jikoo.openinv.internal.container.slot.Content;
-import com.github.jikoo.openinv.internal.spigot26_3.container.slot.ContentCrafting;
-import com.github.jikoo.openinv.internal.spigot26_3.container.slot.ContentCursor;
-import com.github.jikoo.openinv.internal.spigot26_3.container.slot.ContentDrop;
-import com.github.jikoo.openinv.internal.spigot26_3.container.slot.ContentViewOnly;
-import com.github.jikoo.openinv.internal.spigot26_3.container.slot.SlotViewOnly;
-import com.github.jikoo.openinv.internal.spigot26_3.container.slot.placeholder.Placeholders;
+import com.github.jikoo.openinv.internal.spigot26_4.container.slot.ContentCrafting;
+import com.github.jikoo.openinv.internal.spigot26_4.container.slot.ContentCursor;
+import com.github.jikoo.openinv.internal.spigot26_4.container.slot.ContentDrop;
+import com.github.jikoo.openinv.internal.spigot26_4.container.slot.ContentViewOnly;
+import com.github.jikoo.openinv.internal.spigot26_4.container.slot.SlotViewOnly;
+import com.github.jikoo.openinv.internal.spigot26_4.container.slot.placeholder.Placeholders;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.Container;
 import net.minecraft.world.inventory.Slot;
@@ -14,7 +14,7 @@ import net.minecraft.world.item.ItemStack;
 import org.jspecify.annotations.NullMarked;
 
 @NullMarked
-public class OpenInventoryFactory extends com.github.jikoo.openinv.internal.spigot26_3.container.slot.OpenInventoryFactory {
+public class OpenInventoryFactory extends com.github.jikoo.openinv.internal.spigot26_4.container.slot.OpenInventoryFactory {
 
   @Override
   public Content<ServerPlayer, ItemStack, Container, Slot> newCrafting(

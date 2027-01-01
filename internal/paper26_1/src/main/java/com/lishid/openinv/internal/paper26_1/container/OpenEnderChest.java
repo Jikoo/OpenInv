@@ -6,7 +6,7 @@ import net.minecraft.world.item.ItemStack;
 import org.jspecify.annotations.NullMarked;
 
 @NullMarked
-public class OpenEnderChest extends com.lishid.openinv.internal.paper26_3.container.OpenEnderChest {
+public class OpenEnderChest extends com.lishid.openinv.internal.paper26_4.container.OpenEnderChest {
 
   public OpenEnderChest(org.bukkit.entity.Player player) {
     super(player);

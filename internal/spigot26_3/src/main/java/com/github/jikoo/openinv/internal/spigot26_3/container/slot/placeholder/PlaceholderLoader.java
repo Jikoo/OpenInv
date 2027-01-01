@@ -1,20 +1,16 @@
 package com.github.jikoo.openinv.internal.spigot26_3.container.slot.placeholder;
 
-import net.minecraft.world.item.Item;
-import net.minecraft.world.item.Items;
+import net.minecraft.world.item.component.TooltipDisplay;
 import org.jspecify.annotations.NullMarked;
 
+import java.util.LinkedHashSet;
+
 @NullMarked
-public class PlaceholderLoader extends PlaceholderLoaderBase {
+public class PlaceholderLoader extends com.github.jikoo.openinv.internal.spigot26_4.container.slot.placeholder.PlaceholderLoader {
 
   @Override
-  protected Item getWhiteBanner() {
-    return Items.BANNER.white();
-  }
-
-  @Override
-  protected Item getWhiteGlassPane() {
-    return Items.STAINED_GLASS_PANE.white();
+  protected TooltipDisplay createHiddenTooltip() {
+    return new TooltipDisplay(true, new LinkedHashSet<>());
   }
 
 }
